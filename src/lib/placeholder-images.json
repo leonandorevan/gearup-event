@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A DJ performing at a small event with professional lighting.",
+      "imageUrl": "https://images.unsplash.com/photo-1676969609758-b3bdfe8e0b53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkaiUyMGV2ZW50fGVufDB8fHx8MTc2NTgyMzA1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dj event"
+    },
+    {
+      "id": "speaker-1",
+      "description": "A pair of professional PA speakers on stands.",
+      "imageUrl": "https://images.unsplash.com/photo-1663455256102-3892f6b33ab2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwYSUyMHNwZWFrZXJzfGVufDB8fHx8MTc2NTgyMzA1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pa speakers"
+    },
+    {
+      "id": "mixer-1",
+      "description": "A digital audio mixer with many faders and knobs.",
+      "imageUrl": "https://images.unsplash.com/photo-1595520467722-98c9fd0f8fbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhdWRpbyUyMG1peGVyfGVufDB8fHx8MTc2NTgyMzA1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "audio mixer"
+    },
+    {
+      "id": "projector-1",
+      "description": "A high-definition projector on a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1644586195587-4c376c041f08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9qZWN0b3IlMjBjZWlsaW5nfGVufDB8fHx8MTc2NTgyMzA1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "projector ceiling"
+    },
+    {
+      "id": "mic-1",
+      "description": "A wireless microphone standing on a stage.",
+      "imageUrl": "https://images.unsplash.com/photo-1718664485599-eca091b42a69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2lyZWxlc3MlMjBtaWNyb3Bob25lfGVufDB8fHx8MTc2NTgyMzA1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless microphone"
+    },
+    {
+      "id": "lighting-1",
+      "description": "An array of colorful stage lights.",
+      "imageUrl": "https://images.unsplash.com/photo-1599739291413-87017131da6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdGFnZSUyMGxpZ2h0c3xlbnwwfHx8fDE3NjU3NDM3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stage lights"
+    },
+    {
+      "id": "dj-deck-1",
+      "description": "A professional DJ controller deck.",
+      "imageUrl": "https://images.unsplash.com/photo-1602167098991-7cdbfeb0f8d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGolMjBjb250cm9sbGVyfGVufDB8fHx8MTc2NTgyMzA1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dj controller"
+    },
+    {
+      "id": "confirmation-1",
+      "description": "A person happily checking off a list on a clipboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1652501178433-c8f04985fa2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoYXBweSUyMGNoZWNrbGlzdHxlbnwwfHx8fDE3NjU4MjMwNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy checklist"
+    },
+    {
+      "id": "admin-dashboard-1",
+      "description": "An organized desk with a laptop showing charts and graphs.",
+      "imageUrl": "https://images.unsplash.com/photo-1663335058291-e65eead8a1ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkZXNrJTIwZGFzaGJvYXJkfGVufDB8fHx8MTc2NTgyMzA1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk dashboard"
+    },
+    {
+      "id": "fog-machine-1",
+      "description": "A fog machine emitting smoke on a dark stage.",
+      "imageUrl": "https://images.unsplash.com/photo-1601930560024-9b0211b5769a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmb2clMjBtYWNoaW5lfGVufDB8fHx8MTc2NTgyMzA1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fog machine"
+    }
+  ]
 }
